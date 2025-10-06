@@ -4,7 +4,7 @@ import 'package:connectivity_plus/connectivity_plus.dart';
 
 class DBData {
   // var _databaseName = "my_db.db";
-//////////////////////////////Version//28/sep/2025
+  //////////////////////////////Version//28/sep/2025
   static String _version = "Barcode Sys. v.0.8";
   set version(String version) {
     _version = version;
@@ -22,7 +22,7 @@ class DBData {
   // ignore: unnecessary_getters_setters
   set loadData(bool loadDatax) => _loadData = loadDatax;
 
-////////////////////////////String User
+  ////////////////////////////String User
   // ignore: non_constant_identifier_names
   static String _User = "";
   // ignore: unnecessary_getters_setters
@@ -48,7 +48,7 @@ class DBData {
     _GroupM = g;
   }
 
-///////////////////////////CheckListCount
+  ///////////////////////////CheckListCount
   static int _listcount = 0;
   // ignore: unnecessary_getters_setters
   int get listcount {
@@ -60,7 +60,7 @@ class DBData {
     _listcount = listcountx;
   }
 
-////////////////////////////CheckNo
+  ////////////////////////////CheckNo
   static String _checkNo = "";
   // ignore: unnecessary_getters_setters
   String get checkNo => _checkNo;
